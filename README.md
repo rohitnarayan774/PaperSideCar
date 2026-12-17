@@ -1,12 +1,12 @@
 # 📚 PaperSidecar
 
-**Your local research paper assistant — query your PDF collection using any LLM.**
+**Your local research paper assistant — query your research article collection using any LLM.**
 
 PaperSidecar is a lightweight RAG (Retrieval-Augmented Generation) system built for researchers. Drop in your PDFs, index them, and ask questions — answers come grounded in your actual papers, with citations.
 
 ## Why PaperSidecar?
 
-A **sidecar** is the little one-wheeled car bolted to the side of a motorbike — it rides alongside and carries the extra load. PaperSidecar works the same way: your main machine handles search and embeddings, while the LLM runs on a secondary device (a tablet, an old laptop, a phone) over your local Wi-Fi.
+A **sidecar** is the little one-wheeled car bolted to the side of a motorbike: it rides alongside and carries the extra load. PaperSidecar works the same way: your main machine handles search and embeddings, while the LLM runs on a secondary device (a tablet, an old laptop, a phone) over your local Wi-Fi.
 
 **Built for researchers on low-spec hardware.** If your laptop can't run a 4B-parameter model comfortably, offload it to any secondary device running [llama.cpp](https://github.com/ggerganov/llama.cpp). Your laptop does the lightweight work (PDF extraction, embeddings, search), and the sidecar device does the heavy lifting (LLM inference).
 
@@ -34,7 +34,7 @@ A **sidecar** is the little one-wheeled car bolted to the side of a motorbike �
 └─────────────────────────────────┘                      └──────────────────┘
 ```
 
-**Also works single-machine** — just run llama.cpp on the same machine and point to `localhost:8080`.
+**Also works on a single machine** — just run llama.cpp on the same machine and point to `localhost:8080`.
 
 ## Quick Start
 
