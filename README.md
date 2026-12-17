@@ -41,7 +41,7 @@ A **sidecar** is the little one-wheeled car bolted to the side of a motorbike â€
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PaperSidecar.git
+git clone https://github.com/rohitnarayan774/PaperSidecar.git
 cd PaperSidecar
 
 # Create a conda environment (recommended)
